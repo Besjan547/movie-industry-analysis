@@ -1,0 +1,17 @@
+# Dataset, downloaded separately (see the README)
+data/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
